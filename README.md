@@ -1,5 +1,5 @@
 ## Hi there 👋
-# Hi, I'm Tanvi Sharma
+# Hiiiiii, I'm Tanvi Sharma
 
 Third-year B.Tech student in Artificial Intelligence and Data Science at NMIMS, Navi Mumbai. I like building where technology meets visual storytelling: interfaces, creative coding and AI-powered tools. I also paint.
 
