@@ -1,5 +1,5 @@
-## Hi there 👋
-# Hiiiiii, I'm Tanvi Sharma
+
+# Hiiiiii, I'm Tanvi
 
 Third-year B.Tech student in Artificial Intelligence and Data Science at NMIMS, Navi Mumbai. I like building where technology meets visual storytelling: interfaces, creative coding and AI-powered tools. I also paint.
 
@@ -21,9 +21,19 @@ Team projects link to the original repository, which may belong to a teammate.
 - AI Receptive Software Development, Clemson University (Coursera)
 - Learn Python Programming: Beginner to Master, Udemy (61 hours)
 
-## Get in touch
+## Currently building:
+a portfolio that mixes my two worlds, with case studies, creative-coding experiments and a few of my paintings, so you can see how I think as well as what I've made
 
+## Currently learning: 
+Figma prototyping, p5.js for generative art and interactive pieces, and Python and SQL for working with real data. My latest obsession is finding small ways to make technology feel more human
+ I'm happy to talk about hackathons, design and AI, or compare notes on projects
+## Fun fact: 
+I paint, and I'm training my eye for art direction: I collect posters, palettes and layouts I love and try to work out why they work. My dream project is one where a single visual idea runs through a poster, an app and a short animation
+
+## You can connect with me at:
 [LinkedIn](https://www.linkedin.com/in/tanvi-sharma-6a5979335) · [tanvii.1606@gmail.com](mailto:tanvii.1606@gmail.com)
+I'm happy to talk about hackathons, design and AI, or compare notes on projects and always open to learn new things and view things from different perspective
+
 <!--
 **tanvii1606-ship-it/tanvii1606-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
