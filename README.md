@@ -17,7 +17,6 @@ Third-year B.Tech student in Artificial Intelligence and Data Science at NMIMS, 
 Team projects link to the original repository, which may belong to a teammate.
 
 ## Certifications
-
 - AI Receptive Software Development, Clemson University (Coursera)
 - Learn Python Programming: Beginner to Master, Udemy (61 hours)
 
@@ -26,7 +25,7 @@ a portfolio that mixes my two worlds, with case studies, creative-coding experim
 
 ## Currently learning: 
 Figma prototyping, p5.js for generative art and interactive pieces, and Python and SQL for working with real data. My latest obsession is finding small ways to make technology feel more human
- I'm happy to talk about hackathons, design and AI, or compare notes on projects
+
 ## Fun fact: 
 I paint, and I'm training my eye for art direction: I collect posters, palettes and layouts I love and try to work out why they work. My dream project is one where a single visual idea runs through a poster, an app and a short animation
 
